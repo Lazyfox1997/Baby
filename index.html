@@ -15,7 +15,11 @@
         
         /* Navigation Bar */
         .navbar { display: flex; justify-content: space-between; align-items: center; background-color: #ffffff; padding: 15px 50px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; }
-        .logo { font-size: 24px; font-weight: bold; color: #d63384; }
+        
+        /* Logo Styles */
+        .logo { display: flex; align-items: center; font-size: 22px; font-weight: bold; color: #d63384; text-decoration: none; }
+        .logo img { max-height: 50px; width: auto; margin-right: 10px; border-radius: 5px; } /* লোগোর সাইজ ঠিক রাখার জন্য */
+
         .nav-links a { margin-left: 20px; color: #555; font-weight: 500; transition: 0.3s; }
         .nav-links a:hover { color: #d63384; }
         .book-nav-btn { background-color: #d63384; color: white !important; padding: 8px 15px; border-radius: 5px; }
@@ -31,7 +35,7 @@
         .section-title { text-align: center; font-size: 2.2rem; margin: 50px 0 30px; color: #333; }
         .section-title span { color: #d63384; }
 
-        /* Services Section (Clickable Cards) */
+        /* Services Section */
         .services { padding: 40px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
         .service-card { display: block; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: 0.3s; text-align: center; padding-bottom: 20px; color: inherit; cursor: pointer; }
         .service-card:hover { transform: translateY(-8px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
@@ -64,6 +68,8 @@
             .nav-links a { margin-left: 0; }
             .hero h1 { font-size: 2.2rem; }
             .footer-content { text-align: center; }
+            .logo { flex-direction: column; text-align: center; font-size: 20px; }
+            .logo img { margin-right: 0; margin-bottom: 5px; }
         }
     </style>
 </head>
@@ -71,7 +77,11 @@
 
     <!-- Navigation Bar -->
     <nav class="navbar">
-        <div class="logo">Piu Makeover Beauty Touch</div>
+        <!-- লোগো সেকশন আপডেট করা হয়েছে -->
+        <a href="#" class="logo">
+            <img src="logo.png" alt="Logo">
+            Piu Makeover Beauty Touch
+        </a>
         <div class="nav-links">
             <a href="#">Home</a>
             <a href="#services">Services</a>
@@ -91,14 +101,12 @@
     <h2 class="section-title">Our <span>Services</span></h2>
     <section id="services" class="services">
         
-        <!-- নতুন যোগ করা মেকআপ সেকশন -->
         <a href="makeup.html" class="service-card">
             <img src="makeup.jpg" alt="Professional Makeup" class="service-img">
             <h3>Professional Makeup</h3>
             <p>Bridal Makeup, Soft Makeup, Glamour Makeup, HD & Airbrush</p>
         </a>
 
-        <!-- নতুন যোগ করা মেহেন্দি সেকশন -->
         <a href="mehndi.html" class="service-card">
             <img src="mehndi.jpg" alt="Mehndi Design" class="service-img">
             <h3>Mehndi Design</h3>
