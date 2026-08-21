@@ -1,1 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piu Makeover Beauty Touch</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* Basic Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #faf9f9; color: #333; }
+        a { text-decoration: none; }
+        
+        /* Navigation Bar */
+        .navbar { display: flex; justify-content: space-between; align-items: center; background-color: #ffffff; padding: 15px 50px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 24px; font-weight: bold; color: #d63384; }
+        .nav-links a { margin-left: 20px; color: #555; font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover { color: #d63384; }
+        .book-nav-btn { background-color: #d63384; color: white !important; padding: 8px 15px; border-radius: 5px; }
 
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(214, 51, 132, 0.8), rgba(214, 51, 132, 0.6)), url('banner-image.jpg') center/cover; height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 20px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+        .btn-main { background-color: #fff; color: #d63384; padding: 12px 30px; font-size: 18px; font-weight: bold; border-radius: 30px; transition: 0.3s; }
+        .btn-main:hover { background-color: #f1f1f1; transform: scale(1.05); }
+
+        /* Section Titles */
+        .section-title { text-align: center; font-size: 2.2rem; margin: 50px 0 30px; color: #333; }
+        .section-title span { color: #d63384; }
+
+        /* Services Section */
+        .services { padding: 40px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .service-card { background: white; padding: 30px 20px; border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+        .service-card:hover { transform: translateY(-10px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .service-icon { font-size: 40px; color: #d63384; margin-bottom: 15px; }
+        .service-card h3 { margin-bottom: 10px; font-size: 1.3rem; }
+        .service-card p { color: #666; font-size: 0.95rem; line-height: 1.5; }
+
+        /* Gallery Section */
+        .gallery { padding: 40px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+        .gallery-item { position: relative; overflow: hidden; border-radius: 10px; height: 250px; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .overlay { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,0.6); overflow: hidden; width: 100%; height: 0; transition: .5s ease; }
+        .gallery-item:hover .overlay { height: 100%; }
+        .text { color: white; font-size: 20px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; width: 100%; font-weight: bold; }
+
+        /* Footer Section */
+        footer { background-color: #222; color: #ccc; text-align: center; padding: 40px 20px 20px; margin-top: 50px; }
+        .footer-content { display: flex; flex-wrap: wrap; justify-content: space-around; max-width: 1200px; margin: auto; margin-bottom: 20px; text-align: left; }
+        .footer-box { min-width: 250px; margin-bottom: 20px; }
+        .footer-box h3 { color: #fff; margin-bottom: 15px; }
+        .footer-box p { margin-bottom: 8px; }
+        .social-icons a { color: #ccc; font-size: 20px; margin-right: 15px; transition: 0.3s; }
+        .social-icons a:hover { color: #d63384; }
+
+        /* Mobile Responsiveness */
+        @media(max-width: 768px) {
+            .navbar { flex-direction: column; padding: 15px; }
+            .nav-links { margin-top: 15px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .nav-links a { margin-left: 0; }
+            .hero h1 { font-size: 2.2rem; }
+            .footer-content { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Piu Makeover Beauty Touch</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="https://wa.me/91XXXXXXXXXX" class="book-nav-btn" target="_blank">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="hero">
+        <h1>Piu Makeover Beauty Touch</h1>
+        <p>Enhancing your beauty for your most special days.</p>
+        <a href="https://wa.me/91XXXXXXXXXX" class="btn-main" target="_blank">Chat on WhatsApp</a>
+    </header>
+
+    <!-- Services Section -->
+    <h2 class="section-title">Our <span>Services</span></h2>
+    <section id="services" class="services">
+        <div class="service-card">
+            <i class="fa-solid fa-ring service-icon"></i>
+            <h3>Bridal Makeup</h3>
+            <p>Special bridal packages to make you look flawless on your wedding day. Airbrush and HD makeup available.</p>
+        </div>
+        <div class="service-card">
+            <i class="fa-solid fa-spa service-icon"></i>
+            <h3>Pre-Bridal Packages</h3>
+            <p>Special facials, body polishing, pedicures, and manicures for a natural, glowing skin.</p>
+        </div>
+        <div class="service-card">
+            <i class="fa-solid fa-scissors service-icon"></i>
+            <h3>Hair Cut & Spa</h3>
+            <p>Trendy haircuts, hair spa, smoothing, and professional keratin treatments.</p>
+        </div>
+        <div class="service-card">
+            <i class="fa-solid fa-hand-sparkles service-icon"></i>
+            <h3>Nail Art & Extensions</h3>
+            <p>Attractive bridal nail art and premium gel nail extensions.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <h2 class="section-title">Our <span>Gallery</span></h2>
+    <section id="gallery" class="gallery">
+        <div class="gallery-item">
+            <img src="bridal1.jpg" alt="Bridal Makeup">
+            <div class="overlay"><div class="text">Bridal Look</div></div>
+        </div>
+        <div class="gallery-item">
+            <img src="party.jpg" alt="Party Makeup">
+            <div class="overlay"><div class="text">Party Makeup</div></div>
+        </div>
+        <div class="gallery-item">
+            <img src="pre-bridal.jpg" alt="Pre-Bridal">
+            <div class="overlay"><div class="text">Pre-Bridal</div></div>
+        </div>
+        <div class="gallery-item">
+            <img src="nailart.jpg" alt="Nail Art">
+            <div class="overlay"><div class="text">Nail Art</div></div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-box">
+                <h3>Piu Makeover Beauty Touch</h3>
+                <p>We are dedicated to bringing out your flawless beauty with our professional touch.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Address & Contact</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Bankura, West Bengal</p>
+                <p><i class="fa-solid fa-phone"></i> +91 XXXXXXXXXX</p>
+                <p><i class="fa-regular fa-clock"></i> 10:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+        <p style="margin-top: 20px; border-top: 1px solid #444; padding-top: 15px;">&copy; 2026 Piu Makeover Beauty Touch. All Rights Reserved.</p>
+    </footer>
+
+</body>
+  </html>
+                  
